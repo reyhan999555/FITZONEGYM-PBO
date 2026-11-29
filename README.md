@@ -396,16 +396,6 @@ java -cp "bin;lib/*" Main
 
 ---
 
-## 👤 Identitas
-
-| | |
-|---|---|
-| **Nama** | _isi nama Anda_ |
-| **NIM** | _isi NIM Anda_ |
-| **Kelas** | _isi kelas Anda_ |
-| **Mata Kuliah** | Pemrograman Berorientasi Objek |
-| **Dosen Pengampu** | _isi nama dosen_ |
-
 <div align="center">
 
 <br>
